@@ -41,14 +41,15 @@ Version - 2.0 (Gray's Birthday Edition)
 Date - 25/05/2020
 Author - Andy Sibthorp
 Release Notes:
-Significant features added. (As requested by Graham Prior)
-* Command line options now avaible for those special one off runs.
-General changes
-* Removed the echolog function and replaced it with a solution that catches output from anyting the script does that outputs a message. ( exec > >(tee -a "$strLogFileNameAndPath") 2>&1 )
-* When mkvmerge removes the subtitles (SRT) the original file gets .WithSRT added to the filename.
-* Changed some variable names to be more generic (e.g. completeddownloads are now just sources)
-* Added ERROR and WARNING messages with a shit load of conditional checks.
-* Pretty much a total re-write, actually.
+* Significant features added. (As requested by Graham Prior)
+> * Command line options now avaible for those special one off runs.
+* General changes
+> * Removed the echolog function and replaced it with a solution that catches output from anyting the script does that outputs a message.
+> `( exec > >(tee -a "$strLogFileNameAndPath") 2>&1 )`
+> * When mkvmerge removes the subtitles (SRT) the original file gets .WithSRT added to the filename.
+> * Changed some variable names to be more generic (e.g. completeddownloads are now just sources)
+> * Added ERROR and WARNING messages with a shit load of conditional checks.
+> * Pretty much a total re-write, actually.
 
 Version - 1.4
 Date - 23/05/2020
