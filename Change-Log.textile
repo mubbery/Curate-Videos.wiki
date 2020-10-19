@@ -9,13 +9,13 @@ Command Line Mode
   See the usage instructions to see what can be done.  (look in the fDisplayUsage function)
 #
 Auto Mode
-	This script looks for mkv and mp4 files in the directory specifed in the settings section.
-	Any file names that contain a Series / Episode number string will be treated as Shows, all other files will be treated as Films.
-	Films will be moved to the directory specified in the settings section.
-	Shows will be moved to the directory specified in the settings section.
-	Any mkv and mp4 files that are too small will be ignored (Size can be specified).
-	Files bigger than a specified size will have their subtitle streams removed using mkvmerge before they are moved into the right place.
-	All output is logged to a file as well as display on screen.
+*	This script looks for mkv and mp4 files in the directory specifed in the settings section.
+*	Any file names that contain a Series / Episode number string will be treated as Shows, all other files will be treated as Films.
+*	Films will be moved to the directory specified in the settings section.
+*	Shows will be moved to the directory specified in the settings section.
+*	Any mkv and mp4 files that are too small will be ignored (Size can be specified).
+*	Files bigger than a specified size will have their subtitle streams removed using mkvmerge before they are moved into the right place.
+*	All output is logged to a file as well as display on screen.
 
 
 Version : 2.6
@@ -61,14 +61,14 @@ Version : 2.0 (Gray's Birthday Edition)
 Date    : 25/05/2020
 Author  : Andy Sibthorp
 Release Notes:
-  Significant features added. (As requested by Graham Prior)
-		Command line options now avaible for those special one off runs.
-	General changes
-		Removed the echolog function and replaced it with a solution that catches output from anyting the script does that outputs a message. ( exec > >(tee -a "$strLogFileNameAndPath") 2>&1 )
-		When mkvmerge removes the subtitles (SRT) the original file gets .WithSRT added to the filename.
-		Changed some variable names to be more generic (e.g. completeddownloads are now just sources)
-		Added ERROR and WARNING messages with a shit load of conditional checks.
-		Pretty much a total re-write, actually.
+*	Significant features added. (As requested by Graham Prior)
+	-	Command line options now avaible for those special one off runs.
+*	General changes
+	-	Removed the echolog function and replaced it with a solution that catches output from anyting the script does that outputs a message. ( exec > >(tee -a "$strLogFileNameAndPath") 2>&1 )
+	-	When mkvmerge removes the subtitles (SRT) the original file gets .WithSRT added to the filename.
+	-	Changed some variable names to be more generic (e.g. completeddownloads are now just sources)
+	-	Added ERROR and WARNING messages with a shit load of conditional checks.
+	-	Pretty much a total re-write, actually.
 
 Version : 1.4
 Date    : 23/05/2020
@@ -81,29 +81,29 @@ Version : 1.3
 Date    : 14/05/2020
 Author  : Andy Sibthorp
 Release Notes:
-	Now creates log files.
-	Location for log files is be specified in the settings section.
-	Number of log files to keep is be specified in the settings section.
+*	Now creates log files.
+*	Location for log files is be specified in the settings section.
+*	Number of log files to keep is be specified in the settings section.
 
 Version : 1.2
 Date    : 12/05/2020
 Author  : Andy Sibthorp
 Release Notes:
-	Removed the step that checked if there are any subtitles in the file because mkvinfo is not good at this. This means ALL files above the specifed size will be mkvmerged even if they don't have subtitles in them.
-	Now supports files not in a sub folder. Previously it was assumed all downloads what have their own subfolder but this is not 100% true.
-	Moved delete phase to the end of the script.
-	Cleaned up the messages
+*	Removed the step that checked if there are any subtitles in the file because mkvinfo is not good at this. This means ALL files above the specifed size will be mkvmerged even if they don't have subtitles in them.
+*	Now supports files not in a sub folder. Previously it was assumed all downloads what have their own subfolder but this is not 100% true.
+*	Moved delete phase to the end of the script.
+*	Cleaned up the messages
 
 Version : 1.1
 Date    : 11/05/2020
 Author  : Andy Sibthorp
 Release Notes-
-	Added function to detect if the script is already running. (User setting strScriptIsRunningMarkerFileAndPath specifies the file and path)
-	Loops multiple times until all files are gone in case more files are added after the script started.
-	Limited the number of loops (User setting intLoopLimit allows you to change this)
+*	Added function to detect if the script is already running. (User setting strScriptIsRunningMarkerFileAndPath specifies the file and path)
+*	Loops multiple times until all files are gone in case more files are added after the script started.
+*	Limited the number of loops (User setting intLoopLimit allows you to change this)
 
 Version : 1.0
 Date    : 11/05/2020
 Author  : Andy Sibthorp
 Release Notes
-	First production release
+*	First production release
