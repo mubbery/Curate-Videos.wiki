@@ -1,3 +1,4 @@
+
 This script will organise a set of mkv and mp4 files into the desired location with an option to remove any subtitles from those files in the process using mkvmerge. The conditions for each of those actions can be set by the user.
 
 There are 2 modes of operation:
@@ -17,12 +18,12 @@ Usage:
    -r   Recurse Source directory -- Find files within source the specified directory and its sub-directories -- Default is NOT recurse
    -m   Manually select the tracks to include in the mkvmerge output -- Overrides -e option
 
-   -d <number>           Depth - Limit recurse to the number of directories -- 1 = do not recurse
-   -E [Path/Filename]    A file of strings used to exclude files from being processesd by mkvmerge. The files will still be moved.
-   -s [FILE or DIR]      Source directory or File -- Default is current directory
-   -t [DIR]              Target directory -- Default is current directory
-   -f <all/shows/films>  Match using the built in filters -- See filter types below
-   -T [DIR]              Temp directory for mkvmerge -- Default is current directory
+   -d    <number>           Depth - Limit recurse to the number of directories -- 1 = do not recurse
+   -E    [Path/Filename]    A file of strings used to exclude files from being processesd by mkvmerge. The files will still be moved.
+   -s    [FILE or DIR]      Source directory or File -- Default is current directory
+   -t    [DIR]              Target directory -- Default is current directory
+   -f    <all/shows/films>  Match using the built in filters -- See filter types below
+   -T    [DIR]              Temp directory for mkvmerge -- Default is current directory
 
 Filters: This script contains the following 3 built in filters.
    all      No filters. Select all mkv and mp4 files in the specified source directory (This is the Default in command line mode)
